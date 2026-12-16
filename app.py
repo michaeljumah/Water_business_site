@@ -6,11 +6,11 @@ app.config["SECRET_KEY"] = os.environ.get("SECRET_KEY", "change-this-development
 
 # CUSTOMISE THESE SETTINGS FOR YOUR BUSINESS
 BUSINESS = {
-    "name": os.environ.get("BUSINESS_NAME", "BASIL AquaSolutions"),
+    "name": os.environ.get("BUSINESS_NAME", "Bivas Aqua Solutions"),
     "tagline": "Clean water. Reliable flow. Smarter energy.",
     "phone_display": "+254 742025113",
     "phone_link": "+254 742025113",  # WhatsApp number: country code + number, no + or spaces
-    "email": "mosibasil1@gmail.com",
+    "email": "bivasaquasolutions@gmail.com ",
     "location": "Nairobi, Kenya",
     "whatsapp_message": "Hello, I would like to enquire about your products and services."
 }
