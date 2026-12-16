@@ -22,6 +22,21 @@
     display: block;
 }
 
+.brand-banner {
+    width: 100%;
+    text-align: center;
+    background: #000;
+    overflow: hidden;
+}
+
+.brand-banner img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
 
 
 

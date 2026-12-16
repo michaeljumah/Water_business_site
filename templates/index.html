@@ -1,6 +1,12 @@
 {% extends "base.html" %}
 {% block title %}{{ business.name }} | Clean Water & Solar Solutions{% endblock %}
 {% block content %}
+<section class="brand-banner">
+    <img
+        src="{{ url_for('static', filename='images/logo.webp') }}"
+        alt="BVAS Aqua Solutions - Pure Water. Better Life."
+    >
+</section>
 <section class="hero">
   <div class="hero-image"></div>
   <div class="container hero-content">
